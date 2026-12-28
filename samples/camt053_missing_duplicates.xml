@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+  <BkToCstmrStmt>
+    <GrpHdr>
+      <MsgId>CF-CAMT053-MD-20260117</MsgId>
+      <CreDtTm>2026-01-17T18:00:00Z</CreDtTm>
+      <MsgRcpt>
+        <Nm>ClearFlow Demo GmbH</Nm>
+      </MsgRcpt>
+      <MsgPgntn>
+        <PgNb>1</PgNb>
+        <LastPgInd>true</LastPgInd>
+      </MsgPgntn>
+    </GrpHdr>
+    <Stmt>
+      <Id>STMT-MISSING-DUP-2026-01-17</Id>
+      <ElctrncSeqNb>3</ElctrncSeqNb>
+      <CreDtTm>2026-01-17T18:00:00Z</CreDtTm>
+      <FrToDt>
+        <FrDtTm>2026-01-17T00:00:00Z</FrDtTm>
+        <ToDtTm>2026-01-17T23:59:59Z</ToDtTm>
+      </FrToDt>
+      <Acct>
+        <Id>
+          <IBAN>DE89370400440532013000</IBAN>
+        </Id>
+        <Ccy>EUR</Ccy>
+      </Acct>
+      <Ntry>
+        <NtryRef>NTRY-MD-0001</NtryRef>
+        <Amt Ccy="EUR">25.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-01-17</Dt></BookgDt>
+        <ValDt><Dt>2026-01-17</Dt></ValDt>
+        <BkTxCd><Prtry><Cd>NTRF</Cd><Issr>BANK</Issr></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>E2E-DUP-0005</EndToEndId><TxId>TX-MD-0001</TxId></Refs>
+            <RltdPties>
+              <Dbtr><Nm>Alpine Machinery GmbH</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>DE02120300000000202051</IBAN></Id></DbtrAcct>
+            </RltdPties>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>NTRY-MD-0002</NtryRef>
+        <Amt Ccy="EUR">25.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-01-17</Dt></BookgDt>
+        <ValDt><Dt>2026-01-17</Dt></ValDt>
+        <BkTxCd><Prtry><Cd>NTRF</Cd><Issr>BANK</Issr></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>E2E-DUP-0005</EndToEndId><TxId>TX-MD-0002</TxId></Refs>
+            <RltdPties>
+              <Dbtr><Nm>Alpine Machinery GmbH</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>DE02120300000000202051</IBAN></Id></DbtrAcct>
+            </RltdPties>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>NTRY-MD-0003</NtryRef>
+        <Amt Ccy="EUR">40.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-01-17</Dt></BookgDt>
+        <ValDt><Dt>2026-01-17</Dt></ValDt>
+        <BkTxCd><Prtry><Cd>NTRF</Cd><Issr>BANK</Issr></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>E2E-MISSING-0004</EndToEndId><TxId>TX-MD-0003</TxId></Refs>
+            <RltdPties>
+              <Cdtr><Nm>Rhein Logistics AG</Nm></Cdtr>
+              <CdtrAcct><Id><IBAN>DE12500105170648489890</IBAN></Id></CdtrAcct>
+            </RltdPties>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

@@ -1,0 +1,28 @@
+{
+  "version": "2026.1-simulated",
+  "disclaimer": "SIMULATED screening data for local ClearFlow demos and tests only. It is not an official EU, UN, OFAC, or national sanctions list and must never be used for real screening.",
+  "fuzzy_threshold": 0.86,
+  "country_codes": ["IR", "KP", "SY"],
+  "names": [
+    {
+      "name": "Ivan Petrov",
+      "aliases": ["Ivan V Petrov", "Ivan Petrov Jr"],
+      "program": "EU-SIM-2026-001"
+    },
+    {
+      "name": "Nordwind Handels GmbH",
+      "aliases": ["Nordwind Handel", "Nordwind Trading"],
+      "program": "OFAC-SIM-2026-002"
+    },
+    {
+      "name": "Golden Star Shipping Ltd",
+      "aliases": ["Golden Star Shipping", "Golden Star Marine"],
+      "program": "EU-SIM-2026-003"
+    },
+    {
+      "name": "Maria Ivanova",
+      "aliases": ["Mariya Ivanova", "Maria Ivanov"],
+      "program": "OFAC-SIM-2026-004"
+    }
+  ]
+}
